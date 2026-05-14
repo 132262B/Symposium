@@ -1,5 +1,7 @@
 # Symposium
 
+![Symposium](assets/symposium.png)
+
 Turn vague AI requests into precise, testable specs.
 
 Symposium is an open-source skill pack for agentic coding tools. It gives your AI assistant a Socratic interview loop that turns "I want a thing" into a closed **Seed**: goal, constraints, acceptance criteria, and semantic boundary.

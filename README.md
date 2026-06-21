@@ -173,7 +173,7 @@ stop_reason: convergence
 Claude plugin marketplace install:
 
 ```bash
-claude plugin marketplace add symposium https://github.com/Q00/Symposium
+claude plugin marketplace add https://github.com/Q00/Symposium
 claude plugin install symposium@symposium
 ```
 
